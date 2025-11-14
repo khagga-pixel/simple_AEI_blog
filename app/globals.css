@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+body {
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.typing {
+  overflow: hidden;
+  border-right: 2px solid black;
+  animation:3s steps(40, end), blink .5s infinite;
+}
+
+.line{
+  width: 0px;
+  height: 2px;
+  background-color: black;
+  transition: width 0.3s ease;
+
+}
+
+.borA:hover + .line{
+  width: 40px;
+}
+
+.borA:hover{
+  color: red;
+}
+
+.active .line{
+  width: 20px;
+  height: 2px;
+  background-color: black;
+}
+
